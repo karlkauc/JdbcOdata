@@ -43,6 +43,8 @@
 
   <properties>
     <java.version>21</java.version>
+    <!-- CVE-2026-118028; entfernen, sobald Spring Boot >= 11.0.29 mitbringt -->
+    <tomcat.version>11.0.29</tomcat.version>
     <olingo.version>5.0.0</olingo.version>
     <mariadb.version>3.5.11</mariadb.version>
     <jacoco.version>0.8.16</jacoco.version>
